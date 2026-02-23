@@ -1,0 +1,19 @@
+{
+    "name": "rootbrowser",
+    "files":
+    [
+        {
+            "directory": ".",
+            "filters":
+            [
+                "*.cpp",
+                "*.c",
+                "*.h",
+                "*.sh"
+                "*.*"
+            ],
+            "recursive": 1
+        }
+    ]
+
+}
